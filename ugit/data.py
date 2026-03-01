@@ -17,7 +17,7 @@ def hash_object(data, type_='blob'):
     return oid
 
 
-def get_object(oid, expected='blob'):
+def get_object(oid, expected: str | None = 'blob'):
     with open(f'{GIT_DIR}/objects/{oid}', 'rb') as f:
         obj = f.read()
 
